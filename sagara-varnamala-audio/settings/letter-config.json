@@ -6,13 +6,11 @@
         "अ": "a.m4a",
         "आ": "aa.m4a",
         "इ": "i.m4a",
-        "ई": "ii.m4a",
+        "ई": "ee.m4a",
         "उ": "u.m4a",
-        "ऊ": "uu.m4a",
-        "ऋ": "ri.m4a",
-        "ॠ": "rii.m4a",
-        "ऌ": "lri.m4a",
-        "ॡ": "lrii.m4a",
+        "ऊ": "oo.m4a",
+        "ऋ": "rr.m4a",
+        "ॠ": "rrr.m4a",
         "ए": "e.m4a",
         "ऐ": "ai.m4a",
         "ओ": "o.m4a",
@@ -60,24 +58,22 @@
     }
   },
   "kannada": {
-    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/audio/kannada/",
+    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/kannada/",
     "svara": {
       "letters": {
         "ಅ": "a.m4a",
         "ಆ": "aa.m4a",
         "ಇ": "i.m4a",
-        "ಈ": "ii.m4a",
+        "ಈ": "ee.m4a",
         "ಉ": "u.m4a",
-        "ಊ": "uu.m4a",
-        "ಋ": "ru.m4a",
-        "ೠ": "ruu.m4a",
-        "ಌ": "lru.m4a",
-        "ೡ": "lruu.m4a",
+        "ಊ": "oo.m4a",
+        "ಋ": "rr.m4a",
+        "ೠ": "rrr.m4a",
         "ಎ": "e.m4a",
-        "ಏ": "ee.m4a",
+        "ಏ": "e.m4a",
         "ಐ": "ai.m4a",
-        "ಒ": "o.m4a",
-        "ಓ": "oo.m4a",
+        "ಒ": "oh.m4a",
+        "ಓ": "o.m4a",
         "ಔ": "au.m4a",
         "ಅಂ": "am.m4a",
         "ಅಃ": "aha.m4a"
@@ -123,7 +119,7 @@
     }
   },
   "hindi": {
-    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/audio/hindi/",
+    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/hindi/",
     "svara": {
       "letters": {
         "अ": "a.m4a",
