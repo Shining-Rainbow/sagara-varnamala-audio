@@ -1,0 +1,6 @@
+{
+  "name": "SWARA-SAN",
+  "levels": 3,
+  "language": "sanskrit",
+  "letters": ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ॠ", "ए", "ऐ", "ओ", "औ"]
+}
