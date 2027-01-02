@@ -1,0 +1,9 @@
+{
+  "description": "Soft ta and hard Ta varga",
+  "levels": 3,
+  "language": "sanskrit",
+  "letters": [
+    "ट", "ठ", "ड", "ढ", "ण",
+    "त", "थ", "द", "ध", "न"
+  ]
+}
