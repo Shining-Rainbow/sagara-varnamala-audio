@@ -1,6 +1,6 @@
 {
   "sanskrit": {
-    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/audio/sanskrit/",
+    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/sanskrit/",
     "svara": {
       "letters": {
         "अ": "a.m4a",
@@ -58,7 +58,7 @@
     }
   },
   "kannada": {
-    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/kannada/",
+    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/sanskrit/",
     "svara": {
       "letters": {
         "ಅ": "a.m4a",
@@ -119,7 +119,7 @@
     }
   },
   "hindi": {
-    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/hindi/",
+    "prefix": "https://shining-rainbow.github.io/sagara-varnamala-audio/sagara-varnamala-audio/sanskrit/",
     "svara": {
       "letters": {
         "अ": "a.m4a",
